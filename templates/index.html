@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Quote Generator</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .welcome-card {
+            background: #ffffff;
+            width: 420px;
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+            animation: fadeIn 0.9s ease;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .login-btn {
+            background: #667eea;
+            color: #fff;
+        }
+
+        .login-btn:hover {
+            background: #5563d6;
+        }
+
+        .register-btn {
+            background: #f1f1f1;
+            color: #333;
+        }
+
+        .register-btn:hover {
+            background: #e1e1e1;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="welcome-card">
+    <h1>✨ AI Quote Generator</h1>
+    <p>Get inspirational AI-powered quotes anytime, anywhere.</p>
+
+    <a href="/login" class="btn login-btn">Login</a>
+    <a href="/register" class="btn register-btn">Create Account</a>
+</div>
+
+</body>
+</html>
